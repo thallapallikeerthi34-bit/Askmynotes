@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AskMyNotes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container">
+        <h1>AskMyNotes</h1>
+        <p>Ask questions about your notes</p>
+
+        <input
+            id="question"
+            type="text"
+            placeholder="Ask a question..."
+        >
+
+        <input id="file" type="file" accept=".txt">
+
+        <button type="button" onclick="askQuestion()">Ask</button>
+
+        <div id="answer">Answer will appear here.</div>
+    </main>
+
+    <script src="script.js?v=3"></script>
+</body>
+</html>
